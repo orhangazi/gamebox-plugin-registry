@@ -52,6 +52,19 @@
       "url": "https://github.com/orhangazi/gamebox-official-steam-plugin/releases/download/v1.0.0/gamebox-official-steam-plugin-1.0.0-windows-x64.zip",
       "size": 33573123,
       "sha256": "cb7c5d9d079dd62f8a955335460c780e247a5ca1448882d93740340bba816f8c"
+    },
+    {
+      "id": "gamebox.ubisoft",
+      "name": "Ubisoft Connect",
+      "type": "store",
+      "apiVersion": 1,
+      "version": "1.0.0",
+      "platform": "windows-x64",
+      "channel": "official",
+      "repository": "orhangazi/gamebox-official-ubisoft-plugin",
+      "url": "https://github.com/orhangazi/gamebox-official-ubisoft-plugin/releases/download/v1.0.0/gamebox-official-ubisoft-plugin-1.0.0-windows-x64.zip",
+      "size": 37876,
+      "sha256": "64bf45228a5124109cec890fbb6a14d84e6962e04c4d83f96011e51cdf1658b6"
     }
   ]
 }
