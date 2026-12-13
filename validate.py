@@ -8,6 +8,7 @@ from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parent
 OFFICIAL = {
+    "gamebox.ea": "orhangazi/gamebox-official-ea-plugin",
     "gamebox.ubisoft": "orhangazi/gamebox-official-ubisoft-plugin",
     "gamebox.steam": "orhangazi/gamebox-official-steam-plugin",
     "gamebox.gog": "orhangazi/gamebox-official-gog-plugin",

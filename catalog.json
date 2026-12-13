@@ -65,6 +65,19 @@
       "url": "https://github.com/orhangazi/gamebox-official-ubisoft-plugin/releases/download/v1.0.0/gamebox-official-ubisoft-plugin-1.0.0-windows-x64.zip",
       "size": 37876,
       "sha256": "64bf45228a5124109cec890fbb6a14d84e6962e04c4d83f96011e51cdf1658b6"
+    },
+    {
+      "id": "gamebox.ea",
+      "name": "EA",
+      "type": "store",
+      "apiVersion": 1,
+      "version": "1.0.0",
+      "platform": "windows-x64",
+      "channel": "official",
+      "repository": "orhangazi/gamebox-official-ea-plugin",
+      "url": "https://github.com/orhangazi/gamebox-official-ea-plugin/releases/download/v1.0.0/gamebox-official-ea-plugin-1.0.0-windows-x64.zip",
+      "size": 33860,
+      "sha256": "74b22bdda605450aa19c6dd8b4a527df273dc9c44a190bcd8c8873622d43f854"
     }
   ]
 }
