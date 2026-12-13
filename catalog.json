@@ -39,6 +39,19 @@
       "url": "https://github.com/orhangazi/gamebox-official-gog-plugin/releases/download/v1.0.0/gamebox-official-gog-plugin-1.0.0-windows-x64.zip",
       "size": 12454106,
       "sha256": "3d614ba2bbfd3e51016e7af24b13e5ff927507ab71b9e88b7c932e294c57dc14"
+    },
+    {
+      "id": "gamebox.steam",
+      "name": "Steam",
+      "type": "store",
+      "apiVersion": 1,
+      "version": "1.0.0",
+      "platform": "windows-x64",
+      "channel": "official",
+      "repository": "orhangazi/gamebox-official-steam-plugin",
+      "url": "https://github.com/orhangazi/gamebox-official-steam-plugin/releases/download/v1.0.0/gamebox-official-steam-plugin-1.0.0-windows-x64.zip",
+      "size": 33573123,
+      "sha256": "cb7c5d9d079dd62f8a955335460c780e247a5ca1448882d93740340bba816f8c"
     }
   ]
 }
