@@ -7,7 +7,10 @@ import zipfile
 from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parent
-OFFICIAL = {"gamebox.epicgames": "orhangazi/gamebox-official-epic-plugin"}
+OFFICIAL = {
+    "gamebox.epicgames": "orhangazi/gamebox-official-epic-plugin",
+    "gamebox.amazon": "orhangazi/gamebox-official-amazon-plugin",
+}
 
 
 def require(condition, reason):

@@ -20,4 +20,6 @@ class RegistryTests(unittest.TestCase):
         for field, bad in [("repository", "fake/official"), ("url", "https://example.org/a.zip"),
                            ("version", "latest"), ("sha256", "abc"), ("size", -1)]:
             with self.subTest(field=field), self.assertRaises(ValueError):
-                validate({**self.data, "plugins": [{**epic, field: bad}]})
+                validate({**self.data, "plugins": [
+                    {**item, field: bad} if item is epic else item for item in self.data["plugins"]
+                ]})

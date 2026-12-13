@@ -13,6 +13,19 @@
       "url": "https://github.com/orhangazi/gamebox-official-epic-plugin/releases/download/v1.0.0/gamebox-official-epic-plugin-1.0.0-windows-x64.zip",
       "size": 17510123,
       "sha256": "cd7d019cfa0b1f0505f4e5bce19f7e5ab27a5fd183f6671cbe5af39061d14802"
+    },
+    {
+      "id": "gamebox.amazon",
+      "name": "Amazon Games",
+      "type": "store",
+      "apiVersion": 1,
+      "version": "1.0.0",
+      "platform": "windows-x64",
+      "channel": "official",
+      "repository": "orhangazi/gamebox-official-amazon-plugin",
+      "url": "https://github.com/orhangazi/gamebox-official-amazon-plugin/releases/download/v1.0.0/gamebox-official-amazon-plugin-1.0.0-windows-x64.zip",
+      "size": 12035205,
+      "sha256": "87c13fc3de6cc40eb40558faced08202e11e36d09e8b9afab65bfa84f603828e"
     }
   ]
 }
