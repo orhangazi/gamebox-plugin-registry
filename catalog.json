@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "gamebox.epicgames",
+      "name": "Epic Games",
+      "type": "store",
+      "apiVersion": 1,
+      "version": "1.0.0",
+      "platform": "windows-x64",
+      "channel": "official",
+      "repository": "orhangazi/gamebox-official-epic-plugin",
+      "url": "https://github.com/orhangazi/gamebox-official-epic-plugin/releases/download/v1.0.0/gamebox-official-epic-plugin-1.0.0-windows-x64.zip",
+      "size": 17510123,
+      "sha256": "cd7d019cfa0b1f0505f4e5bce19f7e5ab27a5fd183f6671cbe5af39061d14802"
+    }
+  ]
+}
