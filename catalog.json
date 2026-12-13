@@ -78,6 +78,19 @@
       "url": "https://github.com/orhangazi/gamebox-official-ea-plugin/releases/download/v1.0.0/gamebox-official-ea-plugin-1.0.0-windows-x64.zip",
       "size": 33860,
       "sha256": "74b22bdda605450aa19c6dd8b4a527df273dc9c44a190bcd8c8873622d43f854"
+    },
+    {
+      "id": "gamebox.xbox",
+      "name": "Xbox PC",
+      "type": "store",
+      "apiVersion": 1,
+      "version": "1.0.0",
+      "platform": "windows-x64",
+      "channel": "official",
+      "repository": "orhangazi/gamebox-official-xbox-plugin",
+      "url": "https://github.com/orhangazi/gamebox-official-xbox-plugin/releases/download/v1.0.0/gamebox-official-xbox-plugin-1.0.0-windows-x64.zip",
+      "size": 45789,
+      "sha256": "b3c55a1250c3a68cc935230d00a4f5459ff9a33674794ad517a0990d3a9808ac"
     }
   ]
 }
