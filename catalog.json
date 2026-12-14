@@ -104,6 +104,19 @@
       "url": "https://github.com/orhangazi/gamebox-official-torrent-plugin/releases/download/v1.0.0/gamebox-official-torrent-plugin-1.0.0-windows-x64.zip",
       "size": 4091867,
       "sha256": "98883b5e2c35a98db7997ddd7eef814144383aa14e9cf7b10d62a1175ea4dead"
+    },
+    {
+      "id": "gamebox.local-sources",
+      "name": "Local Sources",
+      "type": "store",
+      "apiVersion": 1,
+      "version": "1.0.0",
+      "platform": "windows-x64",
+      "channel": "official",
+      "repository": "orhangazi/gamebox-official-local-plugin",
+      "url": "https://github.com/orhangazi/gamebox-official-local-plugin/releases/download/v1.0.0/gamebox-official-local-plugin-1.0.0-windows-x64.zip",
+      "size": 19626,
+      "sha256": "9702d5d1cf1872d5fd359495c5277bc406baba6c86b9d14aa3e54b2c79c031ae"
     }
   ]
 }
